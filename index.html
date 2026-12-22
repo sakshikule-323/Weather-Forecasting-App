@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly - Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h2>☁ Weatherly</h2>
+            <p>Your weather, your world.</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-box">
+
+            <input type="text" id="cityInput"
+                placeholder="🔍 Search your city...">
+
+            <button onclick="searchWeather()">Search</button>
+
+        </div>
+
+        <button class="location-btn" onclick="getLocation()">
+            📍 Use My Location
+        </button>
+
+        <p id="message"></p>
+
+        <!-- Main Weather Card -->
+        <div class="weather-card">
+
+            <h2 id="city">Welcome!</h2>
+
+            <p class="small-text">Current Weather</p>
+
+            <div id="icon" class="weather-icon">🌤️</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <h3 id="condition">Search your city</h3>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Forecast -->
+        <h2 class="forecast-heading">📅 5-Day Forecast</h2>
+
+        <div id="forecast" class="forecast">
+
+            <p>Search a city to see the forecast.</p>
+
+        </div>
+
+        <footer>
+            Made with ❤️ | Weather data by Open-Meteo
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
